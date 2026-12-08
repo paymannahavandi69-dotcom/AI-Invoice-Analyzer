@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.sqlite3
+*.sqlite
+*.db
+.env
+uploads/
+*.mp3
+chroma_db/
+advanced_rag_db/
+.pytest_cache/
